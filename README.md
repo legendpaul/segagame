@@ -12,6 +12,12 @@ developed side by side and reuse tooling/pipelines without stepping on each othe
   [MicroRetroDodgeball/README.md](MicroRetroDodgeball/README.md) for what's implemented
   and [MicroRetroDodgeball/docs/planning.md](MicroRetroDodgeball/docs/planning.md) for
   the full design/build log.
+- **[SpriteTest](SpriteTest/)** - a sprite test harness (tool, not a game). Browses the
+  MicroRetroDodgeball sprite set on real hardware/emulator: select any sprite, run
+  animation/movement/collision/palette tests, with all state logged as on-screen text
+  so an AI model can drive it from screenshots + joypad inputs. See
+  [SpriteTest/README.md](SpriteTest/README.md) and
+  [SpriteTest/docs/planning.md](SpriteTest/docs/planning.md).
 
 ## Repo layout
 
@@ -24,7 +30,12 @@ segagame/
 │   ├── docs/               Design log + AI-session handover notes
 │   ├── out/                 Build output (rom.bin) - not committed
 │   └── build.bat            One-click build (Windows, requires SGDK)
-└── <next game>/            Future games follow the same layout
+├── SpriteTest/              Sprite test harness (tool, not a game)
+│   ├── src/                 Harness source + verbatim MicroRetroDodgeball art
+│   ├── docs/                Design log
+│   ├── out/                 Build output (rom.bin) - not committed
+│   └── build.bat            One-click build (identical to the game's)
+└── <next game>/             Future games follow the same layout
 ```
 
 Each game folder is self-contained and buildable on its own - `cd` into it and run its

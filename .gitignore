@@ -1,6 +1,15 @@
 # SGDK build output - regenerate with build.bat. Every game subfolder gets
-# its own out/, e.g. MicroRetroDodgeball/out/.
+# its own out/, e.g. MicroRetroDodgeball/out/. SpriteTest's self-test build
+# writes out_st/.
 out/
+out_st/
+
+# Python tool caches
+**/__pycache__/
+*.pyc
+
+# SpriteTest visual-regression output. The golden frames stay in baselines/.
+SpriteTest/tools/selftest/regress_captures/
 
 # Auto-copied by the SGDK build from C:\SGDK\src\boot\sega.s - not authored
 # here. Matches this file under any game subfolder's src/boot/.
